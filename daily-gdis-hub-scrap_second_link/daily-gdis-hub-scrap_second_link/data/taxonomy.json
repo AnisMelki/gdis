@@ -1,0 +1,191 @@
+[
+    {
+        "Name":"2SLGBTQI+ Populations",
+        "Types":"Population Identity Groups",
+        "keywords":"Two-Spirit, Lesbian, Gay, Bisexual, Trans, Queer, Non-binary",
+        "Lexicon":"Individuals who identify as Two-Spirit, lesbian, gay, bisexual, transgender, non-binary, or queer, representing diverse sexual orientations"
+
+
+    },
+    {
+        "Name":"Gender Identity,  Expression and Sex (at birth)",
+        "Types":"Population Identity Groups",
+        "keywords":"Men+, Women+",
+        "Lexicon":"Individuals recorded sex at birth and their self-identified gender, with the + indicating inclusion of diverse identities and expressions related to each category (e.g., cisgender, transgender, non-binary, gender-diverse, or intersex people)"
+    },
+    {
+        "Name":"Immigrants and Non-permanent Residents ",
+        "Types":"Population Identity Groups",
+        "keywords":"Immigrants, Refugees, Economic immigrants, Family-sponsored immigrants, Asylum claimants, Non-permanent residents, Work permit holders, Study permit holders and Other non-permanent residents",
+        "Lexicon":"Individuals who have moved to a country from another, including permanent and temporary residents, refugees, asylum claimants, and people residing through work, study, or other non-permanent permits"
+
+
+    },
+    {
+        "Name":"Indigenous Peoples",
+        "Types":"Population Identity Groups",
+        "keywords":"First Nations, Métis, Inuit",
+        "Lexicon":"Indigenous Peoples in Canada are individuals who identify as First Nations, Métis, or Inuit—the three groups recognized under the Constitution Act, 1982. They hold Indigenous1 and treaty rights affirmed by this Act. Each group has its own distinct histories, languages, cultural practices, and spiritual beliefs, making Indigenous Peoples politically, culturally, legally, and historically unique from other populations in Canada"
+
+
+    },
+    {
+        "Name":"Persons with disabilities ",
+        "Types":"Population Identity Groups",
+        "keywords":"Disabilities / Impairments, Activity limitations / Functional limitations, Participation restrictions / Social inclusion and exclusion, Barriers / Accessibility / Accommodations, Activities of daily living, Support and Services, Equity and inclusion",
+        "Lexicon":"Individuals with physical, sensory, intellectual, cognitive, or mental health impairments who may experience limitations in daily activities or participation in social, educational, employment, or community life. This group may encounter environmental, social, or systemic barriers that affect accessibility and inclusion, and may rely on various supports and services, social, professional, or policy-related, to participate fully and equitably in society"
+
+
+    },
+    {
+        "Name":"Racialized populations ",
+        "Types":"Population Identity Groups",
+        "keywords":"Arab, Black, Chinese, Filipino, Japanese, Korean, Latin American, South Asian, Southeast Asian, West Asian, Racialized groups, Ethnic or cultural origins, Ethnicity/Race",
+        "Lexicon":"This group includes individuals who experience social, economic, or political marginalization based on their racial, ethnic, or cultural origins, including aspects of cultural identity, heritage, and traditions"
+
+
+    },
+    {
+        "Name":"Veterans & Military Personnel ",
+        "Types":"Population Identity Groups",
+        "keywords":"Reserve Force, Regular Force, Veterans, Military Family",
+        "Lexicon":"Individuals currently serving or who have previously served in the armed forces, including members of the Regular and Reserve Forces, Veterans, and their families who are connected to military service"
+
+
+    },
+    {
+        "Name":"Official Language Minority Communities",
+        "Types":"Population Identity Groups",
+        "keywords":"English-speaking minorities, French-speaking minorities, Francophone minority communities, Anglophone minority communities",
+        "Lexicon":"Individuals who belong to English or French speaking communities that are in the minority within their province or territory. This includes Anglophone and Francophone minority communities whose linguistic and cultural identity is shaped by living within a broader population that uses the other official language"
+
+    },
+    {
+        "Name":"Age",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Children, Youth, Adults, Seniors",
+        "Lexicon":"Refers to life-course stage categories that distinguish populations by age, from childhood through older adulthood"
+
+
+    },
+    {
+        "Name":"Caregiving & Care Receiving",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Childcare, Care Economy, Caregivers, Unpaid care work, Elder care",
+        "Lexicon":"Encompasses the provision or receipt of care across the lifespan, including childcare, elder care, unpaid care work, and roles within the broader care economy"
+
+
+    },  
+    {
+        "Name":"Discrimination & Inclusion",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Inclusion, Discrimination, Exclusion",
+        "Lexicon":"Relates to experiences of equitable treatment or unfair disadvantage, including systemic or interpersonal discrimination, social exclusion, and efforts to promote inclusion"
+
+
+    },  
+    {
+        "Name":"Education",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Primary, Secondary, Postsecondary, Adult education, Literacy, Areas of expertise, Training",
+        "Lexicon":"Covers levels of formal and informal learning, literacy, skills development, and specialized training across the education system and adult learning"
+
+
+    },  
+    {
+        "Name":"Employment & Labour",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Labour force participation, Un/employment, Job security and Gig work, Retirement, Full/Part-time",
+        "Lexicon":"Describes engagement in the labour market, including employment status, job stability, full-time, part-time, and non-standard or gig work, as well as transitions into or out of work, including retirement"
+
+
+    },  
+    {
+        "Name":"Quality of Employment",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Working conditions, Occupational health and safety, Job satisfaction, Workplace environment, Work intensity, Work-life balance",
+        "Lexicon":"Refers to the conditions and experiences of work, including workplace safety, workload, job satisfaction, organizational climate, and balance between work and personal life"
+
+
+    },  
+    {
+        "Name":"Family & Household Types ",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Marital Status, Single, Parents, Guardians, Multigenerational households",
+        "Lexicon":"Represents household and family structures, including marital status, caregiving roles, and living arrangements such as single-parent, multigenerational, or guardian-led households"
+
+
+    },  
+    {
+        "Name":"Geography",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Urban, Rural, Municipal, Province/Territory, Census Metropolitan Areas (CMAs)",
+        "Lexicon":"Represents household and family structures, including marital status, caregiving roles, and living arrangements such as single-parent, multigenerational, or guardian-led households"
+
+
+    }, 
+    {
+        "Name":"Health & Disability ",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Access to services, Sexual and Reproductive Health, Mental Health, Physical Health, Wellbeing",
+        "Lexicon":"Encompasses overall health status and access to health and disability-related services, including physical, mental, and sexual/reproductive health, wellbeing, and support for people with disabilities"
+
+
+    },  
+    {
+        "Name":"Income and Socioeconomic Status",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Income, Low income, High income, Poverty, Income inequality, Wage gap",
+        "Lexicon":"Captures financial resources and socioeconomic standing, including income levels, poverty, income distribution, and disparities such as wage gaps"
+
+
+    },  
+    {
+        "Name":"Wealth",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Assets, Debts, Savings",
+        "Lexicon":"Refers to accumulated financial and material resources, including owned assets, savings, and outstanding debts"
+
+
+    },
+    {
+        "Name":"Housing",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Home ownership, Renting, Housing affordability, Dwelling characteristics, Housing needs, Shelter costs, Housing tenure, Housing stock, Homelessness, Housing satisfaction",
+        "Lexicon":"Covers housing conditions and experiences, including affordability, tenure, costs, dwelling characteristics, types of housing, availability, satisfaction, and issues such as housing need or homelessness."
+
+
+    },    
+    {
+        "Name":"Language",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"French, English, Indigenous Languages",
+        "Lexicon":"Relates to individuals’ primary or spoken languages, including Canada’s official languages and Indigenous languages"
+
+
+    },    
+    {
+        "Name":"Religion & Spirituality",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Buddhist/ism, Christian/ianity, Hindu/uism, Jewish/Judaism, Muslim/Islam, Sikh",
+        "Lexicon":"Identifies religious or spiritual affiliation, beliefs, and traditions across major world religions and spiritual communities"
+
+
+    },    
+    {
+        "Name":"Safety & Justice",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Access to justice, Crime, Victimization, Violence, Correctional services, Police",
+        "Lexicon":"Concerns experiences and systems related to safety, law enforcement, justice, crime, victimization, and correctional or policing services"
+
+
+    },    
+    {
+        "Name":"Socioeconomic & Political Participation",
+        "Types":"Social and Economic Characteristics",
+        "keywords":"Time use, Giving, volunteering and participating, Social/Support Networks, Community",
+        "Lexicon":"Examines engagement in community, civic, social, or political life, including volunteering, time allocation, and participation in social or support networks"
+
+
+    }
+]

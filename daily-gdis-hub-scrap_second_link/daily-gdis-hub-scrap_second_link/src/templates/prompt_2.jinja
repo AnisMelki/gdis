@@ -1,0 +1,26 @@
+SYSTEM:
+Return ONLY valid JSON. No extra keys. No prose.
+
+USER:
+Your last response failed Pydantic validation. This is a repair attempt.
+
+BASE PROMPT:
+{{base_prompt}}
+
+INVALID OUTPUT:
+{{previous_output}}
+
+PYDANTIC ERROR:
+{{pydantic_error}}
+
+REPAIR RULES:
+1) Apply minimal edits to make it valid.
+2) Do not change the classification unless required by the BASE PROMPT.
+3) Ensure:
+   - required fields exist
+   - types match (list vs null, string literals, etc.)
+   - no empty lists []
+   - allowed values only (no new labels)
+4) Output ONLY corrected JSON.
+
+Return corrected JSON now.

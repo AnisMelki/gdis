@@ -1,0 +1,182 @@
+[
+    {
+        "title": "Weight change over time and obesity in Canada",
+        "release_date": "April 9, 2026",
+        "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026019-eng.htm",
+        "out_path": "/home/jovyan/workspace/daily-gdis-hub/cached/11-627-m2026019-eng.pdf",
+        "Traitement": "FILTRED",
+        "groups": [],
+        "subject": [],
+        "Analyse_date": "2026-04-09 17:44:04"
+    },
+    {
+        "title": "A day in the life of Canadian children and youth in 2023",
+        "release_date": "March 31, 2026",
+        "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026017-eng.htm",
+        "out_path": "/home/jovyan/workspace/daily-gdis-hub/cached/11-627-m2026017-eng.pdf",
+        "Traitement": "VALID",
+        "groups": [
+            {
+                "label": "Gender Identity,  Expression and Sex (at birth)",
+                "rationale": "The infographic explicitly differentiates activity patterns by Boys+ and Girls+, indicating content organized by sex/gender categories."
+            }
+        ],
+        "subject": [
+            {
+                "label": "Age",
+                "rationale": "The content focuses on distinct age groups: children aged 5\u201311 and youth aged 12\u201317, comparing behaviours between these life stages."
+            },
+            {
+                "label": "Education",
+                "rationale": "The infographic mentions going to school and that children were more likely than youth to look forward to school."
+            },
+            {
+                "label": "Socioeconomic & Political Participation",
+                "rationale": "The material reports on time use and daily activities (online activities, physical activities, reading), which relate to time use and participation."
+            },
+            {
+                "label": "Family & Household Types",
+                "rationale": "The infographic contains measures of evening family meals and who eats with family, indicating household/family time patterns."
+            },
+            {
+                "label": "Geography",
+                "rationale": "Provincial differences are reported (Quebec, British Columbia, Prairies, Ontario, Atlantic), showing geographic variation in behaviours."
+            }
+        ],
+        "Analyse_date": "2026-04-09 17:45:04"
+    },
+    {
+        "title": "Infographic: Police-reported hate crime in Canada, 2024",
+        "release_date": "March 30, 2026",
+        "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026005-eng.htm",
+        "out_path": "/home/jovyan/workspace/daily-gdis-hub/cached/11-627-m2026005-eng.pdf",
+        "Traitement": "VALID",
+        "groups": [
+            {
+                "label": "Racialized populations",
+                "rationale": "The infographic explicitly reports hate crimes motivated by race or ethnicity, noting an 8% increase and detailed counts by racialized groups."
+            },
+            {
+                "label": "2SLGBTQI+ Populations",
+                "rationale": "The report includes hate crimes motivated by sexual orientation and sex/gender (e.g., sexual orientation declined 26%), directly referencing sexual orientation and gender-based targets."
+            },
+            {
+                "label": "Gender Identity,  Expression and Sex (at birth)",
+                "rationale": "The document reports on incidents motivated by sex or gender (+8%), matching content about gender-based motivations for hate crimes."
+            },
+            {
+                "label": "Persons with disabilities ",
+                "rationale": "The infographic notes an 'Other' category that includes mental or physical disabilities as motivations for hate crimes, explicitly identifying disability-targeted incidents."
+            }
+        ],
+        "subject": [
+            {
+                "label": "Safety & Justice",
+                "rationale": "The document is police-reported data on hate crimes, including counts, trends, violent vs non-violent breakdowns and provincial reporting\u2014directly related to safety and justice."
+            },
+            {
+                "label": "Discrimination & Inclusion",
+                "rationale": "Hate crimes reflect discriminatory motivations and exclusion; the report discusses motivations (race, sexual orientation, religion, disability) and trends in discriminatory incidents."
+            },
+            {
+                "label": "Health & Disability ",
+                "rationale": "The infographic explicitly lists mental or physical disabilities as targeted motivations, making health and disability considerations relevant to the persons-with-disabilities group."
+            },
+            {
+                "label": "Geography",
+                "rationale": "The report provides provincial and territorial counts and changes (map and per-province numbers), so geographic breakdowns are central to the content."
+            }
+        ],
+        "Analyse_date": "2026-04-09 17:46:08"
+    },
+    {
+        "title": "Co-operatives in Canada, 2023",
+        "release_date": "March 30, 2026",
+        "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026014-eng.htm",
+        "out_path": "/home/jovyan/workspace/daily-gdis-hub/cached/11-627-m2026014-eng.pdf",
+        "Traitement": "FILTRED",
+        "groups": [],
+        "subject": [],
+        "Analyse_date": "2026-04-09 17:46:29"
+    },
+    {
+        "title": "Who are the sandwich caregivers in Canada? - ARCHIVED",
+        "release_date": "April 2, 2024",
+        "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2024003-eng.htm",
+        "out_path": "/home/jovyan/workspace/daily-gdis-hub/cached/11-627-m2024003-eng.pdf",
+        "Traitement": "VALID",
+        "groups": [
+            {
+                "label": "Persons with disabilities ",
+                "rationale": "The infographic explicitly defines sandwich caregivers as providing unpaid care to people 15 years and older with a long-term condition, disability or aging-related problem, directly referencing persons with disabilities."
+            }
+        ],
+        "subject": [
+            {
+                "label": "Caregiving & Care Receiving",
+                "rationale": "The document centers on unpaid caregiving responsibilities and defines 'sandwich caregivers' based on providing care to children and adults with long-term conditions, matching this subject."
+            },
+            {
+                "label": "Age",
+                "rationale": "The infographic explicitly distinguishes children (under 15) and adults/youth (15 and over) in its definition of sandwich caregivers, making age a key subject."
+            },
+            {
+                "label": "Health & Disability ",
+                "rationale": "The content explicitly references long-term conditions and disability as reasons for care, linking the topic to health and disability issues."
+            }
+        ],
+        "Analyse_date": "2026-04-09 17:47:07"
+    },
+    {
+        "title": "Indigenous victims of homicide in Canada, 2022 - ARCHIVED",
+        "release_date": "March 28, 2024",
+        "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2024015-eng.htm",
+        "out_path": "/home/jovyan/workspace/daily-gdis-hub/cached/11-627-m2024015-eng.pdf",
+        "Traitement": "VALID",
+        "groups": [
+            {
+                "label": "Indigenous Peoples",
+                "rationale": "The release explicitly reports police\u2011identified Indigenous homicide victims in Canada (First Nations, M\u00e9tis, Inuit, and Indigenous group unknown), with counts and rates for 2022."
+            }
+        ],
+        "subject": [
+            {
+                "label": "Safety & Justice",
+                "rationale": "The document provides homicide counts, methods of death (stabbing, shooting, etc.), missing\u2011person status at time of death, and information on accused\u2013victim relationships, all related to safety and justice."
+            },
+            {
+                "label": "Geography",
+                "rationale": "Homicide rates per 100,000 are presented by province and territory and compared nationally between Indigenous and non\u2011Indigenous populations."
+            },
+            {
+                "label": "Family & Household Types",
+                "rationale": "The release details the relationship between victims and accused (spouse/intimate partner, other family, acquaintance, stranger), and highlights differences by sex, which pertains to family/household relationship contexts."
+            }
+        ],
+        "Analyse_date": "2026-04-09 17:48:02"
+    },
+    {
+        "title": "Online child sexual exploitation, 2014 to 2022 - ARCHIVED",
+        "release_date": "March 27, 2024",
+        "url": "https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2024007-eng.htm",
+        "out_path": "/home/jovyan/workspace/daily-gdis-hub/cached/11-627-m2024007-eng.pdf",
+        "Traitement": "VALID",
+        "groups": [
+            {
+                "label": "Gender Identity,  Expression and Sex (at birth)",
+                "rationale": "The document explicitly reports victim sex/gender (most victims were girls; mentions boys), so sex/gender categories are a clear focus."
+            }
+        ],
+        "subject": [
+            {
+                "label": "Age",
+                "rationale": "The report repeatedly specifies victims are children and youth, notably ages 12 to 17, and provides age-specific statistics."
+            },
+            {
+                "label": "Safety & Justice",
+                "rationale": "Content centers on police-reported incidents, charges, court outcomes, unsolved rates and crime statistics related to online child sexual exploitation."
+            }
+        ],
+        "Analyse_date": "2026-04-09 17:48:42"
+    }
+]
