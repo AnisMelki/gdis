@@ -1,0 +1,48 @@
+[project]
+name = "daily-gdis-hub"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "azure-identity>=1.25.1",
+    "bs4>=0.0.2",
+    "dotenv>=0.9.9",
+    "docling-core>=2.64.0",
+    "filetype>=1.2.0",
+    "jinja2>=3.1.6",
+    "langchain>=1.2.10",
+    "langchain-core>=1.2.11",
+    "langchain-openai>=1.1.9",
+    "markitdown[pdf]>=0.1.4",
+    "openai>=2.14.0",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "pydantic>=2.12.5",
+    "pyyaml>=6.0.3",
+    "pydantic-settings>=2.12.0",
+    "regex>=2025.11.3",
+    "requests>=2.32.5",
+    "tenacity>=9.1.4",
+    "transformers>=5.1.0",
+]
+
+[[tool.uv.index]]
+name = "artifactory.cloud.statcan.ca"
+url = "https://svc-das:cmVmdGtuOjAxOjAwMDAwMDAwMDA6dVJ1ZTFLTTUzQjFIWXFpTU5PWG1zOXNBb0lW@artifactory.cloud.statcan.ca/artifactory/api/pypi/pypi-remote/simple" #pragma: allowlist secret
+default = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+
+[[tool.poetry.source]]
+name = "artifactory.cloud.statcan.ca"
+url = " https://svc-das:cmVmdGtuOjAxOjAwMDAwMDAwMDA6dVJ1ZTFLTTUzQjFIWXFpTU5PWG1zOXNBb0lW@artifactory.cloud.statcan.ca/artifactory/api/pypi/pypi-remote/simple"
+priority = "primary"
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.5.1",
+    "pre-commit>=4.5.1",
+]

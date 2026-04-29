@@ -1,0 +1,18 @@
+kind: "GrabNGo"
+
+metadata:
+    # Rationale for YAML configuration : seperate job specifications to make it easier to copy usage for future Hubs
+    # Project
+    project_name: "GDIS-HUB-LLM"
+
+    # Webscraping
+    webscrape_frequency: "daily"
+    
+    # Email Usage Information
+    sender: "statcan.oid-auto.donotreply-nepasrepondre.doi-auto.statcan@statcan.gc.ca"
+    recipient: ["mohamedanis.melki@statcan.gc.ca"]
+    client_name : "GDIS-Hub Team"
+    dissemination_email : "statcan.disswebresearch-diffrechercheweb.statcan@statcan.gc.ca"
+    subject: "Automated-Email: GDIS-HUB article identified for review"
+    attachment: "cached/Analyse_release_articles.xlsx"
+    developer_contact_email: "mohamedanis.melki@statcan.gc.ca"

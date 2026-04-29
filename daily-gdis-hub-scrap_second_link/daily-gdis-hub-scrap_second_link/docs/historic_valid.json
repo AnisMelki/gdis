@@ -1,0 +1,58 @@
+[
+    {
+        "ID": null,
+        "Title_en": "Economic and Social Reports, January 2026",
+        "URL_en": "https://www150.statcan.gc.ca/n1/daily-quotidien/260128/dq260128b-eng.htm",
+        "Title_fr": "Rapports \u00e9conomiques et sociaux, janvier 2026",
+        "URL_fr": "https://www150.statcan.gc.ca/n1/daily-quotidien/260128/dq260128b-fra.htm",
+        "Population groups_en": "Indigenous peoples",
+        "Population groups_fr": "Peuples autochtones",
+        "Subject_en": "Income",
+        "Subject_fr": "Revenu",
+        "Type of Product_en": "The Daily articles",
+        "Type of Product_fr": "Articles du Quotidien",
+        "Release date": "2026-01-28"
+    },
+    {
+        "ID": null,
+        "Title_en": "Health Reports, January 2026",
+        "URL_en": "https://www150.statcan.gc.ca/n1/daily-quotidien/260121/dq260121c-eng.htm",
+        "Title_fr": "Rapports sur la sant\u00e9, janvier 2026",
+        "URL_fr": "https://www150.statcan.gc.ca/n1/daily-quotidien/260121/dq260121c-fra.htm",
+        "Population groups_en": "Persons with disabilities, Women, Immigrants",
+        "Population groups_fr": "Personnes ayant une incapacit\u00e9, Femmes, Immigrants",
+        "Subject_en": "Disability, Gender, Age, Immigrants, Income",
+        "Subject_fr": "Handicap, Genre, \u00c2ge, Immigrants, Revenu",
+        "Type of Product_en": "The Daily articles",
+        "Type of Product_fr": "Articles du Quotidien",
+        "Release date": "2026-01-21"
+    },
+    {
+        "ID": null,
+        "Title_en": "Employment Insurance, November 2025",
+        "URL_en": "https://www150.statcan.gc.ca/n1/daily-quotidien/260122/dq260122a-eng.htm",
+        "Title_fr": "Assurance-emploi, novembre 2025",
+        "URL_fr": "https://www150.statcan.gc.ca/n1/daily-quotidien/260122/dq260122a-fra.htm",
+        "Population groups_en": "Women",
+        "Population groups_fr": "Femmes",
+        "Subject_en": "Gender, Geography, Income",
+        "Subject_fr": "Genre, Lieu de r\u00e9sidence, Revenu",
+        "Type of Product_en": "The Daily articles",
+        "Type of Product_fr": "Articles du Quotidien",
+        "Release date": "2026-01-22"
+    },
+    {
+        "ID": null,
+        "Title_en": "Fertility and intentions: Socioeconomic factors",
+        "URL_en": "https://www150.statcan.gc.ca/n1/daily-quotidien/260126/dq260126a-eng.htm",
+        "Title_fr": "F\u00e9condit\u00e9 et intentions : facteurs socio-\u00e9conomiques",
+        "URL_fr": "https://www150.statcan.gc.ca/n1/daily-quotidien/260126/dq260126a-fra.htm",
+        "Population groups_en": "Women, Immigrants, Racialized groups",
+        "Population groups_fr": "Femmes, Immigrants, Groupes racis\u00e9s",
+        "Subject_en": "Mothers, Gender, Age, Education, Religion, Immigrants, Ethnicity/Race",
+        "Subject_fr": "M\u00e8res, Genre, \u00c2ge, Scolarit\u00e9, Religion, Immigrants, Origine ethnique/race",
+        "Type of Product_en": "The Daily articles",
+        "Type of Product_fr": "Articles du Quotidien",
+        "Release date": "2026-01-26"
+    }
+]
